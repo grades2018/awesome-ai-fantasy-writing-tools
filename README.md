@@ -35,8 +35,8 @@ Long-form platforms that can plan and draft full fantasy novels, not just short 
 
 Keeping kingdoms, bloodlines, and magic rules straight from book one to book five.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Series story bible that carries characters, arcs, open threads, and invented terms into the next volume.
-- [NovelCrafter](https://www.novelcrafter.com/) - Series Codex shared across books so lore and character progressions stay in sync.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#landingSeriesTitle) - Series story bible that carries characters, arcs, open threads, and invented terms into the next volume.
+- [NovelCrafter](https://www.novelcrafter.com/features) - Series Codex shared across books so lore and character progressions stay in sync.
 - [Obsidian](https://obsidian.md/) - Linked-note vault popular for lore wikis, character sheets, and continuity graphs.
 
 ## Worldbuilding Wikis
@@ -77,7 +77,7 @@ Structure and chronology for quests, wars, and multi-POV epics.
 
 Revision and critique for long fantasy drafts.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Manuscript Rewrite for polishing or restructuring a full draft while keeping the author's voice.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#manuscript-rewrite) - Manuscript Rewrite for polishing or restructuring a full draft while keeping the author's voice.
 - [ProWritingAid](https://prowritingaid.com/) - Style and manuscript reports for catching repetition, pacing, and consistency issues.
 - [AutoCrit](https://www.autocrit.com/) - Fiction-focused manuscript critique with genre-aware analysis.
 - [Revise AI](https://www.revise.net/) - AI line editor that shows grammar, clarity, and style suggestions as tracked changes the author accepts or rejects, so a manuscript keeps the writer's voice.
@@ -88,7 +88,7 @@ Revision and critique for long fantasy drafts.
 
 Getting the finished book into ebook and print shape.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Reader and editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#your-author-workspace) - Reader and editor screen for formatting and line edits, with export to EPUB, Word, and Markdown.
 - [Atticus](https://www.atticus.io/) - Cross-platform book formatter for ebook and print interiors.
 - [Vellum](https://vellum.pub/) - Mac book formatting software with polished genre styles.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio.
@@ -97,7 +97,7 @@ Getting the finished book into ebook and print shape.
 
 Covers and titles that signal the subgenre at a glance.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Cover and title engine for unique covers and title ideas matched to the manuscript.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#landingCoverLanesTitle) - Cover and title engine for unique covers and title ideas matched to the manuscript.
 - [BookBrush](https://bookbrush.com/) - Author graphics studio for 3D covers, mockups, and promo images.
 - [Canva](https://www.canva.com/) - Design tool with AI helpers for promo graphics and social assets.
 
