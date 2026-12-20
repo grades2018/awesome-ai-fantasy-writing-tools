@@ -107,6 +107,7 @@ General-purpose models fantasy writers use for brainstorming and lore Q&A.
 
 - [Claude](https://www.anthropic.com/claude) - Long-context AI assistant for lore checks, chapter feedback, and brainstorming.
 - [ChatGPT](https://openai.com/chatgpt/overview) - General AI chatbot for brainstorming magic systems, cultures, and plot options.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Related Lists
 
