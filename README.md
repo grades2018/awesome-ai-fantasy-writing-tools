@@ -62,6 +62,7 @@ Fantasy map makers for endpapers, reader reference, and your own navigation.
 Help with the names, words, and constructed languages that make a world feel real.
 
 - [Fantasy Name Generators](https://www.fantasynamegenerators.com/) - Huge free collection of name generators for races, places, and objects.
+- [LittleTool](https://littletool.com/) - Free browser tools for fiction and web-serial authors, including RPG skill, fantasy class and cultivation realm name generators, run locally with no sign-up.
 - [Name Awesome](https://nameawesome.com/) - Free reference for real first names with meanings, origins, and variant forms in other languages.
 - [RandomGeneratr](https://randomgeneratr.com/npc-generator) - Free NPC cards with names, motives, flaws, secrets, factions, and story hooks for fantasy fiction and tabletop preparation.
 - [Vulgarlang](https://www.vulgarlang.com/) - Conlang generator for consistent fictional languages, words, and grammar.
