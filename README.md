@@ -65,6 +65,7 @@ Help with the names, words, and constructed languages that make a world feel rea
 - [Name Awesome](https://nameawesome.com/) - Free reference for real first names with meanings, origins, and variant forms in other languages.
 - [RandomGeneratr](https://randomgeneratr.com/npc-generator) - Free NPC cards with names, motives, flaws, secrets, factions, and story hooks for fantasy fiction and tabletop preparation.
 - [Vulgarlang](https://www.vulgarlang.com/) - Conlang generator for consistent fictional languages, words, and grammar.
+- [NamingCube Fantasy Name Generator](https://www.namingcube.com/fantasy-name-generator) - Free browser-based fantasy name generator with race, gender, and style options; copy and save favorite names.
 
 ## Plotting and Timelines
 
