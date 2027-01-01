@@ -52,6 +52,7 @@ Encyclopedia-style tools for settings, histories, religions, and factions.
 Fantasy map makers for endpapers, reader reference, and your own navigation.
 
 - [Inkarnate](https://inkarnate.com/) - Browser-based fantasy map maker for world, region, and city maps.
+- [Quarry](https://thestoryshack.com/writer/fantasy-map-maker/) - Draw regional maps, link settlements to lore entries and export the map as a PNG.
 - [Wonderdraft](https://wonderdraft.net/) - Desktop map creation tool for detailed fantasy world maps.
 - [Azgaar's Fantasy Map Generator](https://azgaar.github.io/Fantasy-Map-Generator/) - Free open source generator for procedural worlds with states, cultures, and rivers.
 - [Dungeon Scrawl](https://dungeonscrawl.com/) - Free tool for quick floor plans of castles, dungeons, and buildings.
