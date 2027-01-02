@@ -30,6 +30,7 @@ Long-form platforms that can plan and draft full fantasy novels, not just short 
 - [Squibler](https://www.squibler.io/) - Book writing platform with AI drafting, outlines, and manuscript organization.
 - [NovelAI](https://novelai.net/) - Storytelling-focused AI with lorebooks for prose generation and fiction experimentation.
 - [Dabble](https://www.dabblewriter.com/) - Cloud novel writing app with plot grids, story notes, and goals.
+- [Maliang Writer](https://maliangwriter.com/en/) - Author-led novel workspace (rolling out internationally as Novelfellow) with automatic chapter-level continuity archives for characters, lore, and foreshadowing, three-level outlines, and inline keep-or-revert prose editing.
 
 ## Series Bibles and Lore Continuity
 
